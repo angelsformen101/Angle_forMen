@@ -11,6 +11,9 @@ Allow: /public/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 Disallow: /*.py$
@@ -25,10 +28,19 @@ Allow: /public/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
 User-agent: Googlebot-Image
+Disallow: /admin
+Disallow: /admin/
+Disallow: /admin!
+Disallow: /admin!/
+Disallow: /admin!.html
+Disallow: /api/
 Allow: /public/*.webp
 Allow: /public/*.png
 Allow: /public/*.jpg
@@ -36,6 +48,12 @@ Allow: /logo.png
 Allow: /favicon.webp
 
 User-agent: Googlebot-Video
+Disallow: /admin
+Disallow: /admin/
+Disallow: /admin!
+Disallow: /admin!/
+Disallow: /admin!.html
+Disallow: /api/
 Allow: /public/*.mp4
 
 User-agent: Bingbot
@@ -45,6 +63,9 @@ Allow: /public/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -54,6 +75,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -63,6 +87,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -72,6 +99,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -82,6 +112,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -91,6 +124,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -100,6 +136,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -109,6 +148,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -118,6 +160,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -127,6 +172,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -136,6 +184,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -145,6 +196,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -154,6 +208,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 
@@ -163,6 +220,9 @@ Allow: /locations/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /admin!
+Disallow: /admin
+Disallow: /admin!/
+Disallow: /admin!.html
 Disallow: /admin/
 Disallow: /api/
 

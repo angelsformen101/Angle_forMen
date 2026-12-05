@@ -95,6 +95,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://angelsformen.com/post-ad</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
 
   <!-- ============================================================== -->
   <!-- 4. Trust, Safety, Support & Abuse Reporting                     -->
