@@ -2,95 +2,76 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/admin!",
-      "destination": "/admin!.html"
-    },
-    {
-      "source": "/admin!/",
-      "destination": "/admin!.html"
-    },
-    {
-      "source": "/post-ad",
-      "destination": "/post-ad.html"
-    },
-    {
-      "source": "/post-ad/",
-      "destination": "/post-ad.html"
-    }
-  ],
   "redirects": [
     {
-      "source": "/admin",
-      "destination": "/404",
-      "statusCode": 404
+      "source": "/",
+      "destination": "https://girls.angelsformen.com/",
+      "statusCode": 301
     },
     {
-      "source": "/admin/",
-      "destination": "/404",
-      "statusCode": 404
+      "source": "/index",
+      "destination": "https://girls.angelsformen.com/",
+      "statusCode": 301
     },
     {
-      "source": "/admin/(.*)",
-      "destination": "/404",
-      "statusCode": 404
-    }
-  ],
-  "headers": [
-    {
-      "source": "/admin!",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
+      "source": "/index.html",
+      "destination": "https://girls.angelsformen.com/",
+      "statusCode": 301
     },
     {
-      "source": "/admin!/",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
+      "source": "/locations/:city(dehradun|haldwani|mussoorie|nainital|ramnagar|rishikesh)",
+      "destination": "https://girls.angelsformen.com/locations/:city",
+      "statusCode": 301
     },
     {
-      "source": "/admin!.html",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
+      "source": "/locations/:city(dehradun|haldwani|mussoorie|nainital|ramnagar|rishikesh).html",
+      "destination": "https://girls.angelsformen.com/locations/:city",
+      "statusCode": 301
     },
     {
-      "source": "/admin",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
+      "source": "/:page(about-us|services-directory|post-ad|contact-us|client-safety-guide|fraud-report|terms-of-service|privacy-policy)",
+      "destination": "https://girls.angelsformen.com/:page",
+      "statusCode": 301
     },
     {
-      "source": "/admin/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
+      "source": "/:page(about-us|services-directory|post-ad|contact-us|client-safety-guide|fraud-report|terms-of-service|privacy-policy).html",
+      "destination": "https://girls.angelsformen.com/:page",
+      "statusCode": 301
     },
     {
-      "source": "/api/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow, noarchive"
-        }
-      ]
+      "source": "/:slug(.*dehradun.*)",
+      "destination": "https://girls.angelsformen.com/locations/dehradun",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug(.*haldwani.*)",
+      "destination": "https://girls.angelsformen.com/locations/haldwani",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug(.*mussoorie.*)",
+      "destination": "https://girls.angelsformen.com/locations/mussoorie",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug(.*nainital.*)",
+      "destination": "https://girls.angelsformen.com/locations/nainital",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug(.*ramnagar.*)",
+      "destination": "https://girls.angelsformen.com/locations/ramnagar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug(.*rishikesh.*)",
+      "destination": "https://girls.angelsformen.com/locations/rishikesh",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.*)",
+      "destination": "https://girls.angelsformen.com/",
+      "statusCode": 301
     }
   ]
 }

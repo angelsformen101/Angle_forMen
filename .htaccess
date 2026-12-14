@@ -1,21 +1,26 @@
 # ==============================================================================
-# Apache / LiteSpeed / cPanel Configuration for AngelsForMen
+# Apache / LiteSpeed / cPanel Configuration for AngelsForMen -> Girls Subdomain
 # ==============================================================================
 
 RewriteEngine On
 
-# 1. Secret Admin Access: Only /admin! or /admin!/ serves the admin panel
-RewriteRule ^admin!/?$ admin!.html [L]
+# 1. Exact Homepage & Index Redirects (301 Permanent)
+RewriteRule ^(index(\.html)?)?/?$ https://girls.angelsformen.com/ [R=301,L,NC]
 
-# 2. Block direct access to /admin, /admin/, and /admin/*
-RewriteRule ^admin(/.*)?$ /404.html [R=404,L]
-RewriteRule ^admin!\.html$ /404.html [R=404,L]
+# 2. Exact Matching Location & Brand Pages (strip .html cleanly)
+RewriteRule ^locations/(dehradun|haldwani|mussoorie|nainital|ramnagar|rishikesh)(\.html)?/?$ https://girls.angelsformen.com/locations/$1 [R=301,L,NC]
+RewriteRule ^(about-us|services-directory|post-ad|contact-us|client-safety-guide|fraud-report|terms-of-service|privacy-policy)(\.html)?/?$ https://girls.angelsformen.com/$1 [R=301,L,NC]
 
-# 3. Clean URLs: Serve .html file if existing without showing .html in URL
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME}.html -f
-RewriteRule ^(.*)$ $1.html [L]
+# 3. Smart City Backlink Catchers (e.g. /dehradun-escort-service -> /locations/dehradun)
+RewriteRule dehradun https://girls.angelsformen.com/locations/dehradun [R=301,L,NC]
+RewriteRule haldwani https://girls.angelsformen.com/locations/haldwani [R=301,L,NC]
+RewriteRule mussoorie https://girls.angelsformen.com/locations/mussoorie [R=301,L,NC]
+RewriteRule nainital https://girls.angelsformen.com/locations/nainital [R=301,L,NC]
+RewriteRule ramnagar https://girls.angelsformen.com/locations/ramnagar [R=301,L,NC]
+RewriteRule rishikesh https://girls.angelsformen.com/locations/rishikesh [R=301,L,NC]
 
-# 4. Custom Error Documents
+# 4. Catch-All 301 Permanent Redirect for All Other Backlinks & 404s
+RewriteRule ^(.*)$ https://girls.angelsformen.com/ [R=301,L]
+
+# 5. Fallback Error Document
 ErrorDocument 404 /404.html
